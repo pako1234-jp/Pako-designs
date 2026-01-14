@@ -1,0 +1,134 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pako Designs | Graphics Design</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background-color: #f4f4f4;
+      color: #333;
+    }
+    header {
+      background: linear-gradient(135deg, #000, #333);
+      color: #fff;
+      padding: 20px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.5em;
+      letter-spacing: 2px;
+    }
+    nav {
+      background: #111;
+      display: flex;
+      justify-content: center;
+      padding: 10px 0;
+    }
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+    }
+    nav a:hover {
+      color: gold;
+    }
+    .hero {
+      background: url('https://images.unsplash.com/photo-1522202176988-66273c2fd55f') no-repeat center/cover;
+      color: #fff;
+      padding: 80px 20px;
+      text-align: center;
+    }
+    .hero h2 {
+      font-size: 2.2em;
+    }
+    .container {
+      padding: 40px 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: #fff;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+    .card h3 {
+      margin-top: 0;
+      color: #000;
+    }
+    .contact {
+      background: #000;
+      color: #fff;
+      padding: 40px 20px;
+      text-align: center;
+    }
+    .contact a {
+      color: gold;
+      text-decoration: none;
+      font-size: 1.2em;
+    }
+    footer {
+      background: #111;
+      color: #aaa;
+      text-align: center;
+      padding: 15px;
+      font-size: 0.9em;
+    }
+  </style>
+</head>
+<body>  <header>
+    <h1>PAKO DESIGNS</h1>
+    <p>Professional Graphics Design</p>
+  </header>  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#contact">Contact</a>
+  </nav>  <section class="hero" id="home">
+    <h2>Creative Designs That Speak For Your Brand</h2>
+    <p>Logos • Flyers • Branding • Social Media Designs</p>
+  </section>  <section class="container" id="about">
+    <h2>About Us</h2>
+    <p>
+      Pako Designs is a creative graphics design company focused on delivering
+      high-quality visual solutions for businesses and individuals. We turn ideas
+      into powerful designs that attract, communicate, and sell.
+    </p>
+  </section>  <section class="container" id="services">
+    <h2>Our Services</h2>
+    <div class="services">
+      <div class="card">
+        <h3>Logo Design</h3>
+        <p>Unique and professional logo designs for your brand.</p>
+      </div>
+      <div class="card">
+        <h3>Flyers & Posters</h3>
+        <p>Eye‑catching flyers and posters for adverts and events.</p>
+      </div>
+      <div class="card">
+        <h3>Branding</h3>
+        <p>Complete branding solutions to grow your business identity.</p>
+      </div>
+      <div class="card">
+        <h3>Social Media Designs</h3>
+        <p>Creative posts and banners for all social media platforms.</p>
+      </div>
+    </div>
+  </section>  <section class="contact" id="contact">
+    <h2>Contact Us</h2>
+    <p>Call or WhatsApp us today</p>
+    <p><a href="tel:07072195079">0707 219 5079</a></p>
+  </section>  <footer>
+    <p>© 2026 Pako Designs. All Rights Reserved.</p>
+  </footer></body>
+</html>
